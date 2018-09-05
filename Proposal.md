@@ -1,8 +1,5 @@
 Proposal
 ========
-
-##this will be copied over to the gihub properly before the end of this week. Just providing the GoogleDoc link so you guys can read it now.
-[google doc link](https://drive.google.com/open?id=1ICTuiYfFsZz-e1hLlNHK3_7rYcdaScxQzB8GH3QH2qQ)
 ## Introduction
 There are two main aspects to cover in this proposal. The first and foremost aspect to understand what is authentic education or authentic learning? The second aspect is to determine the scope of virtual reality (VR) in terms of teaching students the natural sciences.  In this proposal, the domain of technology and its use in education will be discussed. The problem space, relating to our chosen domain area, is authentic learning for people that requires no additional training to use. The design direction is implementing three primary goals created from Lombardi’s authentic learning principles that will be used to explore the effectiveness of immersive technology for educating people on certain topics. We have decided to explore this by creating a physics VR application that will allow people to learn about the physics concept of two-dimensional motions. This will be explained in more detail in the design opportunity section.
 
@@ -17,12 +14,34 @@ Researchers are focused on maximizing the potential of VR technologies in all do
 *Identify and describe the domain you will be working in and the problem space you will be exploring. Support and illustrate your description with sources and insights from the combined domain research and any relevent additional sources.*
 ## Design Opportunity and Initial Concept generation
 ## Plan of Work
+Phases have been broken up into weekly sprints, with exception of week 9 and 10 being a two-week sprint cycle. A lot of time has been provided for the construction of the project. This is to cater towards the team having no experience in VR design and developments. By providing more time in the development, unforeseen issues or troubles with understanding can have enough time to be resolved without affecting the project timeline. Ensuring that the project has enough development time will ensure that all data collected from users will be useful and relevant towards our domain area. Testing a prototype that is neither functional, fits requirements, or is useable will provide as much helpful data as a flyscreen on a submarine.
+
+### Week 7 - Proposal, Team Charter, Pitch, Requirements and Design
+The team charter, proposal and pitch will all be completed and finalised before Friday leaving time on the weekend to start initial design and requirements. This is intended to be completed halfway through next week. Starting to become acquainted with _Unity3D_ would be highly recommended. Completing the roll a ball tutorial provided on _Unity3D_ would be highly recommended. This will ensure that time spent in week 8, 9, and 10 would be utilised to its fullest. This week the scrum master is expected to start making contacts for the user testing session. This way people have time to comment and get back to the scrum master regarding user testing times.
+
+### Week 8 -  Finalised Design and Prototype Commencment
+We will have a finalised design of the project and start work on the project prototype as soon as possible to ensure adequate time. As VR development will take time to develop especially as how no one in the team has experience with _Unity3D_  or VR before. 
+
+### Week 9(stand up) & 10 - Prototype construction
+Two weeks is being devoted to the construction of the project. This will leave enough time to ensure that the project is completed before commencing user testing. Remember that the prototype means proof-of-concept and not the actual project in a ready to ship condition.
+
+### Week 11(stand up) - User testing, evaluation and iteration after user testing
+This week will be devoted to conducting user testing sessions and collecting relevant feedback and insights into our projects ability to provide an authentic VR learning experience. User testing session will hopefully be conducted later in this week giving time to construct an appropriate user testing session.
+
+### Week 12 - Iteration for prototype
+Take what we have learnt from week 11’s sprint and make appropriate changes to the prototype to be ready for the final prototype.
+
+### Week 13 - final prototype
+Final touch-ups to the revised prototype will be conducted to be ready for the showcase.
+
 ## Team Members
 
-| |    |
-| ---------------- | ----- |
-| **Name:** Mikaela Rae Somerville<br/>**Key Strengths:** coding/programming, creative problem solver<br/>**Key Weaknesses:**<br/>**What I Hope to Achieve From Working on This Project:**<br/> | **Name:** Sing Jiang Lee<br/>**Key Strengths:** <br/>**Key Weaknesses:**<br/>**What I Hope to Achieve From Working on This Project:**<br/> |
-| **Name:** Muhammad Salman Mushtaq<br/>**Key Strengths:** <br/>**Key Weaknesses:**<br/>**What I Hope to Achieve From Working on This Project:**<br/>| **Name:** Jiacheng Peng <br/>**Key Strengths:** <br/>**Key Weaknesses:**<br/>**What I Hope to Achieve From Working on This Project:**<br/>|
+|   |                                |
+| - | ------------------------------ |
+| **Name:** Mikaela Rae Somerville<br/>**Key Strengths:** Creative problem solver, a logical thinker. I think about the tangibleness of a design rather than an awesome design idea that is not possible.<br/>**Key Weaknesses:** Communication, in terms of understanding what people are talking about and explaining what I'm attempting to convey.<br/>**What I Hope to Achieve From Working on This Project:** I hope to gain more experience of being in a leadership position.<br/> | **Name:** Sing Jiang Lee<br/>**Key Strengths:** I like design. I took three deco courses last semester HCI, graphic design, and design thinking. I gain experience in doing project design in those courses. I study different people's designs and get the idea from them. It is interesting in looking at other people design and learns from their designs. For me, I prefer to make things simple, in my opinion, most things look better when it's less complex.  <br/>**Key Weaknesses:** Communication, not good at communicating with people and English is not my first language, so sometimes I may hard to understand what people talking.<br/>**What I Hope to Achieve From Working on This Project:**<br/> |
+| **Name:** Muhammad Salman Mushtaq<br/>**Key Strengths:** I love writing. I write for some blogs (& friend’s) as well. I am a keen researcher with 2 research projects in my current degree program. I am enthused about science especially Physics and Chemistry. I did my undergrad in economics and masters in marketing; having a diverse academic background I can provide my knowledge and expertise in various fields of study. Currently, I am doing job as a UX designer for an organization; Lawcadia PYT LTD. I have good communication skills and like getting involved in extracurricular activities. I am General Secretary of PSA-UQ and serve as an academic board member in UQ. Apart from that I work with UQ International department as an International Student Ambassador. This opportunity gives me a chance to meet people from different cultures and countries. This extraordinary exposure helps me understand people well and empathize with them. In my spare time, I watch documentaries and seasons. On weekends (only) I do exercise. I love doing research and that is why I plan to apply for a PhD scholarship once I graduate. The areas I would like to work on would be HCI, gamification and UIs.<br/>**Key Weaknesses:** I procrastinate a lot, sleep a lot and I always panic near deadlines. Most importantly, I don’t like talking about my weaknesses and I think this is one of my biggest weaknesses. <br/>**What I Hope to Achieve From Working on This Project:** I have high expectations from this project. I think team Robin would be able to develop and test the prototype that brings good results in terms of user’s understanding and assimilation of project. If so happens, it could lead to a whole new level of research and development for coupling authentic learning with the VR and AR technologies. Such theoretical frameworks can lead to new possibilities in domains of educational result and VR development.<br/>| **Name:** Jiacheng Peng <br/>**Key Strengths:** I like virtual reality technology and data science. I am striving to become an expert in both data science and VR. My dream is to work for tech company and the engineer for designing wearable electronic products. I am self-learning the maths and graphics computing. I can work under extreme pressure. Studying practical skills and know about science can make me feel refreshed.<br/>**Key Weaknesses:** I like being straightforward and practical. Discussing idea above the earth is not my strength. Instead of thinking wildly and broadly, my focus point always falls down to the practicality of the project. I am in my second semester and have not done many hands-on projects. I am hardworking and ambitious but have no deep understanding of technology.<br/>**What I Hope to Achieve From Working on This Project:** By immersing myself in the experience of developing and exploring VR technology, The experience of developing software.<br/>|
+
+  
 
 ## SCORE Analysis for project
 
