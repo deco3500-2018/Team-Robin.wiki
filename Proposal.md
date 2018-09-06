@@ -30,7 +30,7 @@ The aspect of authentic design used in this project and integrated into the prot
     
 This project is based on these features of authentic learning. A breakdown of this feature of authentic design into sub-categories can help in understanding the final approach of this project. The authentic learning principles adopted in this project have practical manifestations in the proposed prototype. The explanation of how authentic learning principles correspond to the expected prototype is given below.
 
-![Authentic Learning Diagram(supplied)]()
+![Authentic Learning Diagram(supplied)](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/authentic_learning.png)
 
 The given table serves two basic purposes for the prototyping. One, is helps in identifying and explaining the practical outcome of the application of certain principle of authentic learning. Two, it sets a parameter of what the team should exactly do. For example, in terms of the first principle; Provision of Purpose, there are a lot of things that can be done. However, defining exactly what we mean and expect to achieve when we say Provision of Purpose, helps the team concentrate on specifically that part and perform that part only.
 ## Design Opportunity and Initial Concept generation
@@ -41,6 +41,7 @@ Our chosen design opportunity is exploring the use of authentic learning princip
 Visual learners are catered for by the use of visual graphics and prompt on the headset's display. Aural learners will have the access to hear commands. Readers will be able to read instructions on the VR headset menu while kinesthetic learners will be able to explore, move and interact with objects that will allow them to learn in their preferred learning method. The design opportunity we have undertaken will cater towards kinesthetic learners while also allowing other learning types to utilise this design and be educated. The immersive environment provided by our design will be engaging and fun for all ages. Shen, Ho, Kuo, and Luong(2017) state in their paper that “VR has the potential to be a powerful tool. It brings experience-based learning to all students by addressing the needs of students with alternative learning styles, and enhancing the impact of educational presentations.”
 
  Instead of testing our design on school-aged children we have decided to test on adults. This is because of the accessibility to adults is a lot higher and requires less paperwork then the access to kids. The other reason for testing on adults is our design is aimed towards exploring authentic learning in an immersive environment, there is no mention of requirements for testing on school-aged children.
+
 ### Insights and additional sources
 Luckin (2012) paper, that was supplied to us from the domain research conducted by another team, provides sections of learning themes that have been identified throughout current technologies used in education. Three of the themes identified in this paper support the use of immersive technology for use in education. The themes of learning by exploring, inquiry, and practice are all implemented in our design concept. From the provided domain research of Ridings and Hullick (2018) from there reference of Martin and Ertzberger(2013), one of there insights was how “mobile technologies keep the learners engaged and provide an authentic learning experience.” Their focus for there domain research was pointed more towards a mobile app rather than use in an immersive technology, but similar principles are applied to immersive technology as to interactive mobile applications.
 
@@ -48,6 +49,7 @@ Luckin (2012) paper, that was supplied to us from the domain research conducted 
 Our target audience is teachers. Allowing teachers to test our project will allow us to gauge how comfortable teacher are with the technology. As defined by Parasveka, Bouta, and Papagianni(2008), the use of technology in the classroom is dependent on how comfortable the teachers are with using the technology.
 
 The aim of the project is to gain an understanding of how immersive technology, such as virtual reality, can be used effectively for the use of educating people. We hope, through testing our project, we will successfully be able to take common two-dimensional physics textbook questions and place them in an authentic immersible learning environment, that requires no additional training to use for teachers.
+
 ### Similar Offerings and Why Our Concept is Different
 Luckin(2012) states in their paper that “current research suggests technology–supported exploration is underused and undervalued within educational settings.” Allison and Hodges (2000) paper note a similar research conducted by Brelsford where they conducted a study on VR for teaching physics concepts to people. There study found that a month after the experiment the people that used the VR technology to understand the concepts, rather than the neutral group, still had a clear understanding of what they learnt compared to the neutral group. This research, according to the reference, was conducted in 1993. We are making our project learn more towards testing teachers with how comfortable they feel with implementing this technology into there classroom. This will be done by creating a physics virtual experience that will test how comfortable the teachers are with using this technology and also if they feel that they would need to be trained in using it.
 
@@ -60,11 +62,11 @@ In the domain of education, researchers are using various techniques to help stu
 
 It is also important to highlight that this proposed prototype is close to Alexander’s four-level model of interactive learning. The VR and the content within VR acting as a lecturer or lecture room that other key aspects of that model are available for the experience model (Chang, 2016). 
 
-![Alexander's four-level model of interactive learning]()
+![Alexander's four-level model of interactive learning](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/alex_four_level.png)
 
 Our proposed prototype is unique from the other researchers because many are working on authentic learning and many are researching on VR technologies, but we have combined both of these research domains and created our new research-design domain. 
 
-![Venn diagram of VR Authentic Learning and our design space(supplied)]()
+![Venn diagram of VR Authentic Learning and our design space(supplied)](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/venn%20diagram.png)
 
 
 ## Plan of Work
