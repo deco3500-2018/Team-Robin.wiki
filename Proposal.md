@@ -1,6 +1,4 @@
 
- Proposal
-========
 ##  Introduction
 There are two main aspects to cover in this proposal. The first and foremost aspect to understand what is authentic education or authentic learning? The second aspect is to determine the scope of virtual reality (VR) in terms of teaching students the natural sciences.  In this proposal, the domain of technology and its use in education will be discussed. The problem space, relating to our chosen domain area, is authentic learning for people that requires no additional training to use. The design direction is implementing three primary goals created from Lombardi’s authentic learning principles that will be used to explore the effectiveness of immersive technology for educating people on certain topics. We have decided to explore this by creating a physics VR application that will allow people to learn about the physics concept of two-dimensional motions. This will be explained in more detail in the design opportunity section.
 
