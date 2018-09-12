@@ -9,4 +9,4 @@ This page is designed to keep a log of what is achieved on a weekly bases by all
 * I will be working on the paper prototyping this week. So far I have already found the following resources. David my tutor was also grateful enough to share another site that also will help me to draw these prototypes.
 * * https://blog.prototypr.io/vr-paper-prototyping-9e1cab6a75f3
 * I have also completed the Unity3D roll-a-ball tutorial to get me re-acquainted with using unity as it has been a while since I did DECO2300.
-* Also created a YouTube playlist of Unity#d VR tutorial videos to help me understand and also the team to understand a bit more with how to create a VR application with Unity3D for the Google CardBoard
+* Also created a YouTube playlist of Unity3D VR tutorial videos to help me understand and also the team to understand a bit more with how to create a VR application with Unity3D for the Google CardBoard
