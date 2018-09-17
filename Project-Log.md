@@ -13,3 +13,11 @@ This page is designed to keep a log of what is achieved on a weekly bases by all
 * Added links to github wiki pages on first wiki page
 ## Salman Mushtaque
 * 
+
+# Week 9
+## Mikaela Rae Somerville
+### Scrum Master duties
+* Have set up a meeting time with Dr Bodento talk about our problem space and domain
+### Normal Duties
+* Finished the paper prototypes they are now on our Google Drive and I Will create A wiki page with the Paper Prototype images on them.
+* I am currently installing and attempting to work on the unity VR, but am experiencing problems in getting it to run. Will post any updates on here.
