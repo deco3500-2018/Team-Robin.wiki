@@ -7,9 +7,10 @@ This authentic learning project is designed to allow the user to see their calcu
 ![Paper Prototype Sketch one](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/concept1-1.jpg)
 
 ![Paper Prototype Sketch Two](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/concept2-1.jpg)
-The two above images demonstrate how the user will interact with the brick. The console as shown in the centre of all the user's(and in more detail on the below image) views will be how the user finds and sets the bricks velocity and horizontal displacment. This method is more prefered as one of the VR design principles dictatse that 
+The two above images demonstrate how the user will interact with the brick. The console as shown in the centre of all the user's(and in more detail on the below image) views will be how the user finds and sets the bricks velocity and horizontal displacement. This method is more prefered as one of the VR design principles dictates that _UX-D9: App never goes to 2D unexpectedly_ along with the uncomfortableness of viewing 2d text on a 3d screen. More about the psychological effects on 2d objects in a 3d scene can be found [here](https://designguidelines.withgoogle.com/cardboard/designing-for-google-cardboard/physiological-considerations.html#physiological-considerations-head-tracking)
 
 It became tough to draw a good sketch of the console in the provided Paper Prototyping layout, so I decided to draw a proper one on 2d paper that allowed me more room to draw all the intricate details.
 ![Sketch of the Console](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/controlPanel-1.jpg)
 
 ![Full view; More realistic](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/full_view-1.jpg)
+The above image provides a more realisitic vision for the project. It provides a mroe fuller view of how the project is expected to viewed in the users eyes.
