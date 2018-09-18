@@ -1,11 +1,13 @@
-* Home
+* [Home](https://github.com/deco3500-2018/Team-Robin/wiki)
 * Research
-  * Proposal
-  * Interview with Dr Boden
+  * [Proposal](https://github.com/deco3500-2018/Team-Robin/wiki/Proposal)
+  * [TL;DR Proposal](https://github.com/deco3500-2018/Team-Robin/wiki/Proposal-TL;DR)
+  * [Interview with Dr Boden](https://github.com/deco3500-2018/Team-Robin/wiki/Qs-for-Discussion-with-Dr-Boden)
 * Requirements
 * Design
-  * Paper Prototype
+  * [Paper Prototype](https://github.com/deco3500-2018/Team-Robin/wiki/Paper-Prototypes)
 * Design Process Overview
+  * [Project Log](https://github.com/deco3500-2018/Team-Robin/wiki/Project-Log)
 * Standups
-  * Week 9
-  * Week 11
+  * [Week 9](https://github.com/deco3500-2018/Team-Robin/wiki/Stand-Up-Week-9)
+  * [Week 11](https://github.com/deco3500-2018/Team-Robin/wiki/Stand-Up-Week-11)
