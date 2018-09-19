@@ -5,6 +5,7 @@
   * [Interview with Dr Boden](https://github.com/deco3500-2018/Team-Robin/wiki/Qs-for-Discussion-with-Dr-Boden)
 * Requirements
   * [User Stories](https://github.com/deco3500-2018/Team-Robin/wiki/User-Stories)
+  * [Data Gathering](https://github.com/deco3500-2018/Team-Robin/wiki/Interview-Notes-and-Evaluation)
 * Design
   * [Paper Prototype](https://github.com/deco3500-2018/Team-Robin/wiki/Paper-Prototypes)
 * Design Process Overview
