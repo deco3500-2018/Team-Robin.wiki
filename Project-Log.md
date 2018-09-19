@@ -27,6 +27,6 @@ This page is designed to keep a log of what is achieved on a weekly bases by all
 * created an informed consent form for the interview with r Boden
 * helped create some of the interview questions we are asking Dr Boden.
 ## Salman Mushtaque
-Created some questions for the most important part of this project; the interview with Dr. Boden
-Consulted with some engineering friends to figure out the formula to be implemented in the prototype. (Under process)
-Performed some design drills for the background and interface of the application (prototype).
+* Created questions for the most important part of this project; the interview with Dr. Boden
+* Consulted with some engineering friends to figure out the formula to be implemented in the prototype. (Under process)
+* Performed some design drills for the background and interface of the application (prototype).
