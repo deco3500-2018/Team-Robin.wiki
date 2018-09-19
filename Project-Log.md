@@ -22,5 +22,7 @@ This page is designed to keep a log of what is achieved on a weekly bases by all
 * Finished the paper prototypes they are now on our Google Drive and I Will create A wiki page with the Paper Prototype images on them.
 * I am currently installing and attempting to work on the unity VR, but am experiencing problems in getting it to run. Will post any updates on here.
 * Followed these tutorials to get my computer ready: [Google VR SDK](https://developers.google.com/vr/develop/unity/get-started-android), [Android environment setup](https://docs.unity3d.com/Manual/android-sdksetup.html). As I installed with the console package instead of installing Android Studio I used the following Oogle references [Android Developers: sdkmanager](https://developer.android.com/studio/command-line/sdkmanager#install_packages)
-* As of 5:41 pm 17/09/2018 I was able to get a test Unity program to go onto my phone via a USB cord. THis took me all day but I got it to work
+* As of 5:41 pm 17/09/2018 I was able to get a test Unity program to go onto my phone via a USB cord. This took me all day but I got it to work
 * I plan on writing up a wiki page on how to get it to work and what you need to install to get it to work
+* created an informed consent form for the interview with r Boden
+* helped create some of the interview questions we are asking Dr Boden.
