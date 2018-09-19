@@ -14,4 +14,4 @@ User story 5
 - As the parent, I wish have my children learning in a funny environment so that they won't have pressure studying
 
 User story 6
-As the student, I try to have a machai that help me do my homework and help me understand it
+- As the student, I try to have a machai that help me do my homework and help me understand it
