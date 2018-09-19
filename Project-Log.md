@@ -30,3 +30,4 @@ This page is designed to keep a log of what is achieved on a weekly bases by all
 * Created questions for the most important part of this project; the interview with Dr. Boden
 * Consulted with some engineering friends to figure out the formula to be implemented in the prototype. (Under process)
 * Performed some design drills for the background and interface of the application (prototype).
+JIACHENG PENG 
