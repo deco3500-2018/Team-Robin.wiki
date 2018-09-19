@@ -1,2 +1,2 @@
 User story 1
--As a teacher user, I would like a interactive classroom where teacher can express impart abstract knowledge to students with the help of digital technologies as it will help them to understand the content.
+- As a teacher user, I would like a interactive classroom where teacher can express impart abstract knowledge to students with the help of digital technologies as it will help them to understand the content.
