@@ -1,3 +1,5 @@
+# Informed Consent Form
+![](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/concentForm.jpg)
 # Interview Questions
 1. What are some roadblocks you have experienced with implementing technology in classrooms?
 
