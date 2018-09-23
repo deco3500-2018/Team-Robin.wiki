@@ -24,8 +24,10 @@ This page is designed to keep a log of what is achieved on a weekly bases by all
 * Followed these tutorials to get my computer ready: [Google VR SDK](https://developers.google.com/vr/develop/unity/get-started-android), [Android environment setup](https://docs.unity3d.com/Manual/android-sdksetup.html). As I installed with the console package instead of installing Android Studio I used the following Oogle references [Android Developers: sdkmanager](https://developer.android.com/studio/command-line/sdkmanager#install_packages)
 * As of 5:41 pm 17/09/2018 I was able to get a test Unity program to go onto my phone via a USB cord. This took me all day but I got it to work
 * I plan on writing up a wiki page on how to get it to work and what you need to install to get it to work
-* created an informed consent form for the interview with r Boden
-* helped create some of the interview questions we are asking Dr Boden.
+* Created an informed consent form for the interview with r Boden
+* Helped create some of the interview questions we are asking Dr Boden.
+* 23/09/2018 added the gaze feature for the project where you gaze over the "view console" text or the "move back" text and you either move closer or move away from the console panel.
+
 ## Salman Mushtaque
 * Created questions for the most important part of this project; the interview with Dr. Boden
 * Consulted with some engineering friends to figure out the formula to be implemented in the prototype. (Under process)
