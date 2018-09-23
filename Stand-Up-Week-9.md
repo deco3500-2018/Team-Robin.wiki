@@ -19,6 +19,7 @@ I will review the interview and try to find out how to improve our design.
 # What obstacles are impeding my progress?
 **Mikaela Rae Somerville**
 unity 3d and all its dependenceies.
-<br/>**Jiacheng Peng**
-**Jicheng Peng**
+<br/>
+**Jiacheng Peng**
 keep working on Unity and watching the tutorial for unity.
+Looking for related paper and finish the bibliography
