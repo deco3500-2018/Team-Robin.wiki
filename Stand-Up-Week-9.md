@@ -15,7 +15,7 @@
 **Mikaela Rae Somerville**
 I will do the interview alogn with the reast of my team memmbers with Dr Boden and work on the documentation a bit.
 **Jiacheng Peng**
-I will review the interview and try to find out how to improve our design
+I will review the interview and try to find out how to improve our design.
 # What obstacles are impeding my progress?
 **Mikaela Rae Somerville**
 unity 3d and all its dependenceies.
