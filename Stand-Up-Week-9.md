@@ -14,11 +14,11 @@
 # What will I do today?
 **Mikaela Rae Somerville**
 I will do the interview alogn with the reast of my team memmbers with Dr Boden and work on the documentation a bit.<br/>
-*Jiacheng Peng*
+**Jiacheng Peng**
 I will review the interview and try to find out how to improve our design.
 # What obstacles are impeding my progress?
 **Mikaela Rae Somerville**
 unity 3d and all its dependenceies.
-**Jiacheng Peng**
+<br/>**Jiacheng Peng**
 **Jicheng Peng**
 keep working on Unity and watching the tutorial for unity.
