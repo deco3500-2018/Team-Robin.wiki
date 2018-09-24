@@ -13,6 +13,7 @@
 <br><br><br>**Jiacheng Peng**<br>
 * Join the interview with Dr Bodento and talk about the domain and the problem space.
 * Discoveries and create user stories in correspondence to our domain.
+* Get Unity environment setting up and run the mini project.
 # What will I do today?
 **Mikaela Rae Somerville**
 I will do the interview alogn with the reast of my team memmbers with Dr Boden and work on the documentation a bit.<br/>
