@@ -11,8 +11,13 @@ This page is designed to keep a log of what is achieved on a weekly bases by all
 * I have also completed the Unity3D roll-a-ball tutorial to get me re-acquainted with using unity as it has been a while since I did DECO2300.
 * Also created a YouTube playlist of Unity3D VR tutorial videos to help me understand and also the team to understand a bit more with how to create a VR application with Unity3D for the Google CardBoard
 * Added links to github wiki pages on first wiki page
+
 ## Salman Mushtaque
 * 
+
+## SingJiang Lee
+* Completed the Unity3D roll-a-ball tutorial.
+* Learn Unity3D VR by watching Unity3D VR tutorial videos on YouTube.
 
 # Week 9
 ## Mikaela Rae Somerville
@@ -32,4 +37,8 @@ This page is designed to keep a log of what is achieved on a weekly bases by all
 * Created questions for the most important part of this project; the interview with Dr. Boden
 * Consulted with some engineering friends to figure out the formula to be implemented in the prototype. (Under process)
 * Performed some design drills for the background and interface of the application (prototype).
-* JIACHENG PENG 
+* JIACHENG PENG
+
+## SingJiang Lee
+* Learn to design 3D interface on Unity for VR.
+* Learn Unity3D VR by watching Unity3D VR tutorial videos on YouTube. 
