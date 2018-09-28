@@ -13,9 +13,9 @@ This page is designed to keep a log of what is achieved on a weekly bases by all
 * Added links to GitHub wiki pages on the first wiki page
 
 ## Salman Mushtaque
-started going through the literature review for the corresponding domains i.e., technology and education to make better questions for the interview.
-Discussed the design aspects and gave input about the objects in the VR schemes.
-Started planning for the poster. Drew some mind maps and discussed it with Mikaela.
+*Started going through the literature review for the corresponding domains i.e., technology and education to make better questions for the interview.
+*Discussed the design aspects and gave input about the objects in the VR schemes.
+*Started planning for the poster. Drew some mind maps and discussed it with Mikaela.
 
 
 ## SingJiang Lee
