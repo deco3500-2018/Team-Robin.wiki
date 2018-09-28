@@ -10,10 +10,13 @@ This page is designed to keep a log of what is achieved on a weekly bases by all
 * * https://blog.prototypr.io/vr-paper-prototyping-9e1cab6a75f3
 * I have also completed the Unity3D roll-a-ball tutorial to get me re-acquainted with using unity as it has been a while since I did DECO2300.
 * Also created a YouTube playlist of Unity3D VR tutorial videos to help me understand and also the team to understand a bit more with how to create a VR application with Unity3D for the Google CardBoard
-* Added links to github wiki pages on first wiki page
+* Added links to GitHub wiki pages on the first wiki page
 
 ## Salman Mushtaque
-* 
+started going through the literature review for the corresponding domains i.e., technology and education to make better questions for the interview.
+Discussed the design aspects and gave input about the objects in the VR schemes.
+Started planning for the poster. Drew some mind maps and discussed it with Mikaela.
+
 
 ## SingJiang Lee
 * Completed the Unity3D roll-a-ball tutorial.
@@ -34,7 +37,10 @@ This page is designed to keep a log of what is achieved on a weekly bases by all
 * 23/09/2018 added the gaze feature for the project where you gaze over the "view console" text or the "move back" text and you either move closer or move away from the console panel.
 
 ## Salman Mushtaque
-* Created questions for the most important part of this project; the interview with Dr. Boden
+* Collaborated with Mikaela on the interview with Dr. Boden.
+Prepared questions for the interview and defined the premises of our study area and domain of the project.
+Attended the interview session and had an in-depth discussion about "use of technology in education settings"
+Since the findings are very subjective, they cannot be explained here.
 * Consulted with some engineering friends to figure out the formula to be implemented in the prototype. (Under process)
 * Performed some design drills for the background and interface of the application (prototype).
 * JIACHENG PENG
