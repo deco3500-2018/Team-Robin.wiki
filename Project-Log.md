@@ -45,7 +45,8 @@ Since the findings are very subjective, they cannot be explained here.
 * Consulted with some engineering friends to figure out the formula to be implemented in the prototype. (Under process)
 * Performed some design drills for the background and interface of the application (prototype).
 * JIACHENG PENG
-
+## 
+* 
 ## SingJiang Lee
 * Learn to design 3D interface on Unity for VR.
 * Learn Unity3D VR by watching Unity3D VR tutorial videos on YouTube. 
