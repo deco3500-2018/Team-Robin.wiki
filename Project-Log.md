@@ -17,7 +17,8 @@ This page is designed to keep a log of what is achieved on a weekly bases by all
 *Discussed the design aspects and gave input about the objects in the VR schemes.
 *Started planning for the poster. Drew some mind maps and discussed it with Mikaela.
 ## Jiacheng Peng
-
+* Started going through authentic and virtual reality related literature review and try to  
+* Discussed with D.Boden whith the problem space 
 ## SingJiang Lee
 * Completed the Unity3D roll-a-ball tutorial.
 * Learn Unity3D VR by watching Unity3D VR tutorial videos on YouTube.
