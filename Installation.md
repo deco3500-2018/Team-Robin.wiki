@@ -27,12 +27,27 @@ Just follow [this](https://docs.unity3d.com/Manual/android-sdksetup.html) tutori
 # Building
 Ensure the SDK and JDK paths are filled in in ```Edit > External Tools > Android```
 
+# Just getting the dang prototype to run on my computer
+If you have followed the above instructions you should now be able to start and run the prototype on your computer. Hit the play button in unity, but before that ensure that in the scene mode in the drop-down that the "both eyes" is checked. The images below provide a step-by-step guide of how to ensure that the correct jkfjdhafsjk is selected.
+
+## How to get to the control panel
+Simply gaze at the text "jfjfjkfskjfsklj" and wait for the timer to finish and you will be teleported closer to the console so you can type on the keypad. 
+
+## How to type on the keypad
+On the google cardboard there is only one button on the top right of the viewer, but in unity, you just use your left mouse button to click on the numbers.
+
+## how to move around
+In our prototype, you can only move backwards and forwards, you do this by gazing at the text on the control panel. There will always be two text options on the control panel that will let you teleport towards and away from the control panel "view control panel" and "move back". Gazing at either of these text options with the reticle(red dot) should expand the dot, change the text colour and start the gaze timer. You hold your gaze at the text until the timer has completed, when the timer has completed you then will be teleported either towards or away from the control panel depending on what text you gazed at. TAKE PHOTOS IN UNITY TO SHOW BEING AT AND AWAY FROM THE CONTROL PANEL.
+
+# How to make the brick fly
+ADD IMAGE OF BUTTON TO PRESS TO MAKE BRICK FLY ALONG WITH DESCRIPTIONS.
+
 # Troubleshooting
 Most troubles can be solved by uninstalling and reinstalling either unity or Android SDk<br><br>
 **Problem:** I keep getting this adb.exe error? <br>
-**Solution:** How I fixed it was uninstalling everyhting android sdk realated and starting over again. Previously I had Android Studio installed witha  a wrong version so I uninstalled android studio and used the ```sdkmanager``` comannd line tool.<br><br>
+**Solution:** How I fixed it was uninstalling everything android sdk related and starting over again. Previously I had Android Studio installed with a wrong version so I uninstalled android studio and used the ```sdkmanager``` command line tool.<br><br>
 **Problem:*** I just won't work? <br>
-**Solution:** Well that is not a very specific probelm but I would suggest checking that you have all teh Android packages installed and that the unity version you are using is ```2018.2.8f1``` <br>
+**Solution:** Well that is not a very specific problem but I would suggest checking that you have all the Android packages installed and that the unity version you are using is ```2018.2.8f1``` <br>
 <br>
 **Problem:** Unity says a package is missing?<br>
 **Solution:** If it is a GoogleVr package then Unity probably means [this one](https://developers.google.com/vr/develop/unity/get-started-android)
