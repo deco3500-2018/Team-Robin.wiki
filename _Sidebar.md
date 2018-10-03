@@ -14,3 +14,5 @@
 * Standups
   * [Week 9](https://github.com/deco3500-2018/Team-Robin/wiki/Stand-Up-Week-9)
   * [Week 11](https://github.com/deco3500-2018/Team-Robin/wiki/Stand-Up-Week-11)
+* Other
+  * [[Instillation Guide|Installation]]
