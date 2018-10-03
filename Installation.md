@@ -29,6 +29,9 @@ Ensure the SDK and JDK paths are filled in in ```Edit > External Tools > Android
 
 # Just getting the dang prototype to run on my computer
 If you have followed the above instructions you should now be able to start and run the prototype on your computer. Hit the play button in unity, but before that ensure that in the scene mode in the drop-down that the "both eyes" is checked. The images below provide a step-by-step guide of how to ensure that the correct jkfjdhafsjk is selected.
+<p> just a side not our prototype is designed to be used with a Google Cardboard headest where the most recent build would be on a phone. So how you will be viewing our prototype will being testing mode. The google cardboard we will be using is this one.
+![front view](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/cardboard-frontView.jpg)
+![side view with button visible](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/cardboard-sideView.jpg)
 
 ## How to get to the control panel
 Simply gaze at the text "jfjfjkfskjfsklj" and wait for the timer to finish and you will be teleported closer to the console so you can type on the keypad. 
