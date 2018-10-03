@@ -6,6 +6,7 @@
 * Requirements
   * [User Stories](https://github.com/deco3500-2018/Team-Robin/wiki/User-Stories)
   * [Data Gathering](https://github.com/deco3500-2018/Team-Robin/wiki/Interview-Notes-and-Evaluation)
+  * [Functional & Non-Functional Requirements](https://github.com/deco3500-2018/Team-Robin/wiki/Functional-and-Non-Functional)
 * Design
   * [Paper Prototype](https://github.com/deco3500-2018/Team-Robin/wiki/Paper-Prototypes)
 * Design Process Overview
