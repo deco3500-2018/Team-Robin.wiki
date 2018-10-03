@@ -44,8 +44,9 @@ Attended the interview session and had an in-depth discussion about "use of tech
 Since the findings are very subjective, they cannot be explained here.
 * Consulted with some engineering friends to figure out the formula to be implemented in the prototype. (Under process)
 * Performed some design drills for the background and interface of the application (prototype).
-* JIACHENG PENG
-## 
+## JIACHENG PENG
+* Setting up the development environment for Android with unity.
+* Enhance my understanding about the Unity 3D,including what it can do, how to do, and what should be avoided during the development process.
 * 
 ## SingJiang Lee
 * Learn to design 3D interface on Unity for VR.
