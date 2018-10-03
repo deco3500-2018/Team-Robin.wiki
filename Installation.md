@@ -45,7 +45,7 @@ On the google cardboard there is only one button on the top right of the viewer,
 In our prototype, you can only move backwards and forwards, you do this by gazing at the text on the control panel. There will always be two text options on the control panel that will let you teleport towards and away from the control panel "view control panel" and "move back". Gazing at either of these text options with the reticle(red dot) should expand the dot, change the text colour and start the gaze timer. You hold your gaze at the text until the timer has completed, when the timer has completed you then will be teleported either towards or away from the control panel depending on what text you gazed at. TAKE PHOTOS IN UNITY TO SHOW BEING AT AND AWAY FROM THE CONTROL PANEL.
 
 ## How to Make the Brick Fly
-ADD IMAGE OF BUTTON TO PRESS TO MAKE BRICK FLY ALONG WITH DESCRIPTIONS.
+ADD IMAGE OF BUTTON TO PRESS TO MAKE BRICK FLY ALONG WITH DESCRIPTIONS. #11
 
 # Troubleshooting
 Most troubles can be solved by uninstalling and reinstalling either unity or Android SDk<br><br>
