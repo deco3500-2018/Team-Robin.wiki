@@ -47,7 +47,7 @@ Since the findings are very subjective, they cannot be explained here.
 ## JIACHENG PENG
 * Setting up the development environment for Android with unity.
 * Enhance my understanding about the Unity 3D,including what it can do, how to do, and what should be avoided during the development process.
-* 
+* Synthesis all the research paper and mediating.
 ## SingJiang Lee
 * Learn to design 3D interface on Unity for VR.
 * Learn Unity3D VR by watching Unity3D VR tutorial videos on YouTube. 
