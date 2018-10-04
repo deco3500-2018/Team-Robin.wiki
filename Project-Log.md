@@ -50,4 +50,31 @@ Since the findings are very subjective, they cannot be explained here.
 * Synthesis all the research paper and mediating.
 ## SingJiang Lee
 * Learn to design 3D interface on Unity for VR.
-* Learn Unity3D VR by watching Unity3D VR tutorial videos on YouTube. 
+* Learn Unity3D VR by watching Unity3D VR tutorial videos on YouTube.
+
+# Week 10 
+## Mikaela Rae Somerville
+* 
+* 
+* 
+## Salman Mushtaque
+* Since most of the development work is done by the team, I started working on USER TESTING.
+* Made Some USER TESTS for once the working prototype is finished, we need to test it on users.
+* Started work on my bibliography draft for next week is the deadline.
+* Narrowed down the content of Poster to specific papers and performed concept mapping on the selected papers.
+* Checked the spelling mistakes in Team Robin repository.
+* Started work on design ideas for the Poster.
+## JIACHENG PENG
+* 
+* 
+* 
+* 
+* 
+## SingJiang Lee
+* 
+* 
+* 
+* 
+* 
+* 
+* 
