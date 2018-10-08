@@ -10,6 +10,8 @@ User story 3
 User story 4
 - As a teacher user, I want to present content in an interesting way. So that children will have a different way of understanding the concept I am trying to get across in an authentic manner.
 
+User Story 5
+- As a teacher, I want a technology that is simple to use and provides educational support for my students, so that I don't feel embarrassed that I might mess up when using the technology in front of my students or have no knowledge of how to help the students use the technology in class.
 User story 6
 - As a teacher user, I would like the students to have hands-on experience with certain concepts. So that they have a better understanding of the content I teach them in my class.
 
