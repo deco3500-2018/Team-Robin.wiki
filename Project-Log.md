@@ -71,10 +71,5 @@ Since the findings are very subjective, they cannot be explained here.
 * 
 * 
 ## SingJiang Lee
-* 
-* 
-* 
-* 
-* 
-* 
-* 
+* Design interface for the console.
+* Find useful unity function tutorial videos on YouTube.
