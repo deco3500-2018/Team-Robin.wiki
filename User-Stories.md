@@ -35,3 +35,6 @@ User story 13
 
 User story 14
 - As a teacher, I would like to know what are the tools and strategies that can make the classroom experience more interesting and entertaining for children.
+
+User story 15
+- As researcher, I want to have an scientific methodology to teach students.
