@@ -1,6 +1,7 @@
 # Functional
 The product must be able to help the student on learning <br>
 The product must be an app <br>
+The lens of view must be movable in the product <br>
 The product must not require additional training <br>
 The product shall not be wifi dependent <br>
 The product shall have a reticle <br>
