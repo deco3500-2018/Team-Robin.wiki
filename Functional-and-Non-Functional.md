@@ -6,6 +6,7 @@ The product must not require additional training <br>
 The product shall not be wifi dependent <br>
 The product shall have a reticle <br>
 # Non-Functional 
+The product shall have 
 The product shall sign up.<br>
 The product will be made with unity3d with the Google VR package.<br>
 The product will conform to the Google VR development guidelines <br>
