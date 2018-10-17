@@ -5,7 +5,7 @@
   * [Interview with Dr Boden](https://github.com/deco3500-2018/Team-Robin/wiki/Qs-for-Discussion-with-Dr-Boden)
 * Requirements
   * [User Stories](https://github.com/deco3500-2018/Team-Robin/wiki/User-Stories)
-  * [User Stories Board](https://github.com/deco3500-2018/Team-Robin/wiki/_User-Story-Board)
+  * [User Stories Board](https://github.com/deco3500-2018/Team-Robin/wiki/User-Story)
   * [Data Gathering](https://github.com/deco3500-2018/Team-Robin/wiki/Interview-Notes-and-Evaluation)
   * [Functional & Non-Functional Requirements](https://github.com/deco3500-2018/Team-Robin/wiki/Functional-and-Non-Functional)
 * Design
