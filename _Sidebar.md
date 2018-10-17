@@ -2,7 +2,6 @@
 * Research
   * [Proposal](https://github.com/deco3500-2018/Team-Robin/wiki/Proposal)
   * [TL;DR Proposal](https://github.com/deco3500-2018/Team-Robin/wiki/Proposal-TL;DR)
-  * [Interview with Dr Boden](https://github.com/deco3500-2018/Team-Robin/wiki/Qs-for-Discussion-with-Dr-Boden)
 * Requirements
   * [User Stories](https://github.com/deco3500-2018/Team-Robin/wiki/User-Stories)
   * [User Stories Board](https://github.com/deco3500-2018/Team-Robin/wiki/User-Story)
