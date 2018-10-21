@@ -6,6 +6,7 @@
 - The product must be able to let students figure out the solution <br>  
 - The product shall not be wifi dependent <br>
 - The product shall have a reticle <br>
+- The product shall have a User guide guiding users to use the product
 # Non-Functional 
 - The product shall have 
 - The product shall sign up.<br>
