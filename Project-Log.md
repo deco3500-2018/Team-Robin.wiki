@@ -65,9 +65,9 @@ Since the findings are very subjective, they cannot be explained here.
 * Checked the spelling mistakes in Team Robin repository.
 * Started work on design ideas for the Poster.
 ## JIACHENG PENG
-* 
-* 
-* 
+* Make the advertising video for the conception in the team.
+* Generate more user stories to optimise the design of the application.
+* Provide initiative of helping with user testing
 * 
 * 
 ## SingJiang Lee
