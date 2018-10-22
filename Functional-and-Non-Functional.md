@@ -1,15 +1,15 @@
 # Functional
 - The product must be able to help the student in learning <br>
-- The product must be an app <br>
-- The lens of view must be movable in the product <br>
 - The product itself must not require additional training <br>
 - The product must be able to let students figure out the solution <br>  
-- The product shall not be wifi dependent <br>
+- The project will not be wifi dependent <br>
+- The project will have head tracking<br>
+- The project will use an authentic learning example for physic<br>
 - The product shall have a reticle <br>
-- The product shall have a User guide guiding users to use the product
+- The project must not give users motion sickness<br>
+- The product shall have a User guide guiding users to use the product<br>
+- The product must not maek the user feel uncomfortable in any way.
 # Non-Functional 
-- The product shall have 
-- The product shall sign up.<br>
 - The product will be made with unity3d with the Google VR package.<br>
 - The product will conform to the Google VR development guidelines <br>
 - The product will not give users motion sickness, as there will be head tracking capabilities<br>
@@ -18,6 +18,7 @@
 - The product will use a 2-dimensional motion problem as the concept for our project<br>
 - The product will use a Google Cardboard as the VR headset<br>
 - The product will work on a Google Pixel 2 phone<br>
+- The procudt should work on all newwer android phones and possibly some iPhones<br>
 - The product will not be designed for long periods of use<br>
 - The product will assist students in there understanding of physics concepts<br>
 - The product will allow teachers to feel comfortable with students using it <br>
