@@ -16,8 +16,15 @@ The following gif is of the user inputting a number less then the required numbe
 The follwoing gif demonstrates a user inputting a number into the consoel taht is larger then expected and landing away form the dot.
 ![](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/GIF/awayFrom.gif)
 
-The following gif demonstrates the user inputtng the correct number into the control panel and making the brick land correctly on the dot
+The following gif demonstrates the user inputting the correct number into the control panel and making the brick land correctly on the dot
 ![](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/GIF/flyingBrickOnDot.gif)
+
+The reset button in use
+
+![](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/GIF/reset.gif)
+
+This is an example of what happens when you don't do the correct sequence of inputs
+![](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/GIF/blackLaunchButton.gif)
 
 The calculation of the timeframe of flying brick.
 ![](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/behind.jpg)
