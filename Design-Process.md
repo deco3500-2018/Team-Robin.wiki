@@ -1,20 +1,56 @@
 # Conference Poster & Promotional Material
-[Conference Poster PDF](https://github.com/deco3500-2018/Team-Robin/blob/master/Documents/Presentation2.pdf)
-![](https://github.com/deco3500-2018/Team-Robin/blob/master/Documents/conferencePosterImage.jpg)
+[Conference Poster PDF](../../blob/master/Documents/Presentation2.pdf)
+![](../../blob/master/Documents/conferencePosterImage.jpg)
 
-[Brocure](https://github.com/deco3500-2018/Team-Robin/blob/master/Documents/deco3500-brochure.pdf)
+[Brocure](../../blob/master/Documents/deco3500-brochure.pdf)
 
 # Prototype & Instructions for deployment
-For our project it is recomened to use the Android Phone and Google Cardboard installation as it is requires less time and effort to get it to run. If a Google cardbaord is unavailabe, despit the expereince being lost, it is still recommened to use the android phone approach. If this option is unavailabel, installing it on your computer is the only option left. THis particular options requres alot more time in order to get it to run.
+For our project, it is recommended to use the Android Phone and Google Cardboard installation as it requires less time and effort to get it to run. If a Google cardboard is unavailable, despite the experience being lost, it is still recommended to use the android phone approach. If this option is unavailable, installing it on your computer is the only option left. This particular option requires a lot more time in order to get it to run.
 ## Android Phone Prototype(recommended)
-- [Prototype for installation on Android Phone](https://github.com/deco3500-2018/Team-Robin/blob/master/Builds/17-10-18%20build.apk)
-- [Installation guide for Android Phone](https://github.com/deco3500-2018/Team-Robin/wiki/Installation#just-getting-the-dang-prototype-to-run-on-your-android-phone)
+- [Prototype for installation on Android Phone](../../blob/master/Builds/17-10-18%20build.apk)
+- [Installation guide for Android Phone](../Installation#just-getting-the-dang-prototype-to-run-on-your-android-phone)
 
-## Installation on computer 
-This type of installation requires cloning the most recent copy of our repository and following the steps outlined in [this](https://github.com/deco3500-2018/Team-Robin/wiki/Installation#required-installations-and-versions) installation guide.
+## Installation on a computer 
+This type of installation requires cloning the most recent copy of our repository and following the steps outlined in [this](../Installation#required-installations-and-versions) installation guide.
 # Summary
 > What is the problem space and how did you address it?
 
 # Process
+
+# Who did What
+## Mikaela Rae Somerville
+- interviewed one user [#15](../../issues/15)
+- [Proposal](../wiki/Proposal)
+- wrote Interview questions for Dr Boden
+- Wrote interview transcript for users [9](../../issues/9) [5](../../issues/5)
+- wrote the [informed consent form](https://github.com/deco3500-2018/Team-Robin/blob/master/Documents/Informed%20Consent.pdf) e363e19
+- Did [Paper Prototype](../wiki/Paper-Prototypes) | [history](../Paper-Prototypes/_history)
+- Did final prototype 0ca5028146ca7c94d13ed0129a452821ab49ee1c
+- did [readme.md](../..//blob/master/README.md) | [history](../../commits/master/README.md)
+- [Installation Manual](../Installation) 9d86ef3 fb5a767 f126395 aa4885f
+- [Digital Prototype](../Prototype-VR-Unity) [#32](../../issues/32) f912360 cef0b78 ac3d500
+- [functional & non-functional requirements](../Functional-and-Non-Functional) [#14](../../issues/14) f2d7831 d2d2cc4 e9cf9bc
+- [User Stories](../User-Stories) e708e65 2e0c1bf f04f978
+- [Design Process](../Design-Process) [#17](../Design-Process)
+
+c8ac124 f69c859 468505b
+
+
+## Salman Mushtaque
+- [Conference Poster](../../blob/master/Documents/Presentation2.pdf)
+- interviewed users
+- [Proposal](../Proposal)
+- did [readme.md](../../blob/master/README.md) 813ae4f
+- wrote Interview questions for Dr Boden
+- reticle images [#3](../../issues/3)
+
+## Sing Jiang Lee(Jason)
+- text on console [#1](../../issues/1) [#8](../../issues/8) 90ec0ec 4a14d34 
+- [Brocure](../../blob/master/Documents/deco3500-brochure.pdf) a0f8c41 
+- [Digital Prototype](../Prototype-VR-Unity) 8554340 1ec54f7 c667d5d
+- [Functional Requirements](../Functional-and-Non-Functional) [#14](../../issues/14) | [history](../Functional-and-Non-Functional/_history)
+## Jiacheng Peng
+- video [#17](../../issues/17)
+- [User Stories](../User-Stories) [#16](../../issues/16)
 # How the prototype came to be
 # Why it is the way it is
