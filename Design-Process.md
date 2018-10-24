@@ -1,3 +1,4 @@
+[google doc for writing the summary and procee](https://docs.google.com/document/d/1NXgOpI6pqWzeW4MeygGTeQwRhyyjIL7MP7g-uSwMHr0/edit#)
 # Conference Poster & Promotional Material
 [Conference Poster PDF](../../blob/master/Documents/Presentation2.pdf)
 ![](../../blob/master/Documents/conferencePosterImage.jpg)
