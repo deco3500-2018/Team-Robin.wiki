@@ -11,6 +11,6 @@ FInished up the prototype and help Salman with his user testing session. I have 
 
 # Salman Mushtaque
 
-# SIng Jiang Lee
+# Sing Jiang Lee
 
 # Jiacheng Peng
