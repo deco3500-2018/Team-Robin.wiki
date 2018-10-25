@@ -6,7 +6,7 @@
 [Brocure](../../blob/master/Documents/deco3500-brochure.pdf)
 
 # Prototype & Instructions for deployment
-For our project, it is recommended to use the Android Phone and Google Cardboard installation as it requires less time and effort to get it to run. If a Google cardboard is unavailable, despite the experience being lost, it is still recommended to use the android phone approach. If this option is unavailable, installing it on your computer is the only option left. This particular option requires a lot more time in order to get it to run.
+For our project, it is recommended to use the Android Phone and Google Cardboard installation as it requires less time and effort to get it to run. If a Google cardboard is unavailable, despite the experience being lost, it is still recommended to use the android phone approach. If this option is unavailable, installing it on your computer is the only option left. This particular option requires a lot more time to get it to run.
 ## Android Phone Prototype(recommended)
 - [Prototype for installation on Android Phone](../../blob/master/Builds/17-10-18%20build.apk)
 - [Installation guide for Android Phone](../Installation#just-getting-the-dang-prototype-to-run-on-your-android-phone)
@@ -23,12 +23,18 @@ Our problem space is that teachers are scared of using technology in front of st
 Originally we had planned to create our application similar to the below image.
 ![](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/deco3500_1.jpg)
 
-As you can see the idea of having a plane and a dot to land on has alwasy been apart of the application design. In sketch there are three sliders present on the left, bottom, and right side of the screen. Originally there were designed to move with the user. The user would have been allowed to move the acceleration, speed/time and other things by using the reticle and the button ontop of the VR headset to change the the numbers. A more detailed sketch can be found below of the improved version
+As you can see the idea of having a plane and a dot to land on has always been apart of the application design. In sketch, there are three sliders present on the left, bottom, and right side of the screen. Originally there were designed to move with the user. The user would have been allowed to move the acceleration, speed/time and other things by using the reticle and the button on top of the VR headset to change the numbers. A more detailed sketch can be found below of the improved version
 
 ![](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/deco3500_2.jpg)
 
-This image demnstrates a bit better of how the original application was to work. But as you can probably tell probably tell from teh scrippled out line, is that this iteration was later abandond. Haivng the scroll bars conflicted with one of the VR design principles
+This image demonstrates a bit better of how the original application was to work. But as you can probably tell from the scribbled outline, is that this iteration was later abandoned. Having the scrollbars conflicted with one of the VR design principles and also does not fit in with this VR design type. [Google VR Design Principles](https://designguidelines.withgoogle.com/cardboard/designing-for-google-cardboard/physiological-considerations.html#physiological-considerations-head-tracking) state that all 2d elements must be put into a 3d space so the scrollbars had to be replaced with with teh console. Having the scrollbars constantly there would become distracting. Having the scrollbars there would also not give users control over what they can see, they are forced to have the scrollbars there, so it was decided to remove the scrollbars and instead place a control panel in game to allow a more immersive experience. This is how the below sketch was created.
 
+![](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/finalDraftDesign.JPG)
+
+This sketch demonstrates the introduction of the control panel. This control panel grants the users a more immersive way of controlling the numbers in the application. With this draft, I still kept the scrollbars, but this was later changed to the number pad, which can be seen in the final version of this prototype.
+
+![](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/controlPanel-1.jpg)
+This image demonstrtes the control panel which users use to input the number for the distance between the brick and dot in order to get it to land in the correct space. To explain in more detail the users are given the inital velocity of _5m/s_ changing _y_ displacment of _30m_, and the user is supposed to figure out the change in _x_ dsipalcment by figuring out the time taken. In the end _t_ value becomes _2.47s_ which then makes the change in _x_ displacment _12.37m_ or rounded up to be _13m_. Unfortunatly due to time constraints teh _t_ aspet was never implemented into the prototype. One limitation of our prototype is it is intended to give multiple authentic learning problems but our current prototype only does one.
 
 # Who did What
 ## Mikaela Rae Somerville
@@ -68,5 +74,3 @@ c8ac124 f69c859 468505b
 ## Jiacheng Peng
 - video [#17](../../issues/17)
 - [User Stories](../User-Stories) [#16](../../issues/16)
-# How the prototype came to be
-# Why it is the way it is
