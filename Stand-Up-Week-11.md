@@ -8,3 +8,9 @@ Due to me spending so much time on this course my other course has fallen greatl
 
 ## What I plan on doing
 FInished up the prototype and help Salman with his user testing session. I have finished this today the latest build can be found [here](https://github.com/deco3500-2018/Team-Robin/blob/master/Builds/10-10-18%20build.apk)
+
+# Salman Mushtaque
+
+# SIng Jiang Lee
+
+# Jiacheng Peng
