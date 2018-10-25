@@ -13,8 +13,9 @@ For our project, it is recommended to use the Android Phone and Google Cardboard
 
 ## Installation on a computer 
 This type of installation requires cloning the most recent copy of our repository and following the steps outlined in [this](../Installation#required-installations-and-versions) installation guide.
+
 # Summary
-> What is the problem space and how did you address it?
+Our problem space is that teachers are scared of using technology in front of students. With our interview with Dr Boden she stated that “teachers become focused on learning the technology, and lose focus on teaching” she also said that they become quite anxious when having to use technology in front of there students. By using VR technology, such as the Google Cardboard, we hope to find a way to build confidence in technologies use in classrooms. VR will provide added benefits to any curriculum with its immersive element, allowing teachers to use authentic learning techniques. To test this we created a physics concept application, specifically a kinematic motion application designed to be used by physics teachers to teach this type of content. 
 
 # Process
 
