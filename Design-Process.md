@@ -18,6 +18,17 @@ This type of installation requires cloning the most recent copy of our repositor
 Our problem space is that teachers are scared of using technology in front of students. With our interview with Dr Boden she stated that “teachers become focused on learning the technology, and lose focus on teaching” she also said that they become quite anxious when having to use technology in front of there students. By using VR technology, such as the Google Cardboard, we hope to find a way to build confidence in technologies use in classrooms. VR will provide added benefits to any curriculum with its immersive element, allowing teachers to use authentic learning techniques. To test this we created a physics concept application, specifically a kinematic motion application designed to be used by physics teachers to teach this type of content. 
 
 # Process
+>How did you tackle this problem? Us images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
+
+Originally we had planned to create our application similar to the below image.
+![](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/deco3500_1.jpg)
+
+As you can see the idea of having a plane and a dot to land on has alwasy been apart of the application design. In sketch there are three sliders present on the left, bottom, and right side of the screen. Originally there were designed to move with the user. The user would have been allowed to move the acceleration, speed/time and other things by using the reticle and the button ontop of the VR headset to change the the numbers. A more detailed sketch can be found below of the improved version
+
+![](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/deco3500_2.jpg)
+
+This image demnstrates a bit better of how the original application was to work. But as you can probably tell probably tell from teh scrippled out line, is that this iteration was later abandond. Haivng the scroll bars conflicted with one of the VR design principles
+
 
 # Who did What
 ## Mikaela Rae Somerville
