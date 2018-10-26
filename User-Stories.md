@@ -30,11 +30,3 @@ User story 11
 User story 12
 - As a researcher, it would be a good study if I can make empirical evidence out of such observations and present my recommendations.
 
-User story 13
-- As a researcher, it can also help me identify the areas to be improved. For example, it can be an improvement in the UI or the whole User Experience.
-
-User story 14
-- As a teacher, I would like to know what are the tools and strategies that can make the classroom experience more interesting and entertaining for children.
-
-User story 15
-- As researcher, I want to have an scientific methodology to teach students.
