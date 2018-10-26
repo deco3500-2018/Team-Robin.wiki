@@ -72,6 +72,8 @@ c8ac124 f69c859 468505b
 - write user stories
 - wireframed the poster
 - designed the poster
+- Had two idead about making the poster, either a background of Jacaranda or a foreground of a led pencil. Made both of these prototypes on my Samsung Note 5.
+
 - Uploaded the data from interviews to google drive, the data includes pictures and audio clips.
 
 ## Sing Jiang Lee(Jason)
