@@ -65,6 +65,14 @@ c8ac124 f69c859 468505b
 - did [readme.md](../../blob/master/README.md) 813ae4f
 - wrote Interview questions for Dr Boden
 - reticle images [#3](../../issues/3)
+- interviewed 5 users
+- wrote questions for the users
+- as per users' permission made pictures and did the audio recording of the questions
+- only 3 users allowed the audio recording
+- write user stories
+- wireframed the poster
+- designed the poster
+- Uploaded the data from interviews to google drive, the data includes pictures and audio clips.
 
 ## Sing Jiang Lee(Jason)
 - text on console [#1](../../issues/1) [#8](../../issues/8) 90ec0ec 4a14d34 
