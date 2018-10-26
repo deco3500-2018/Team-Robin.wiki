@@ -22,7 +22,7 @@ I did some of the documentation on wiki pages, and solve GitHub issues. And also
 ## Challengers 
 The challenge was using unity on github. They was problem when pushing the progress and the file will be overwrite. I have clone the prototype several time.
 
-##Next to do
+## Next to do
 I am helping Mikaela on calculating the farme time on the prototype. 
 Help to design the brochure 
 # Jiacheng Peng
