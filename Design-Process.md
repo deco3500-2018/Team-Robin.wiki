@@ -1,4 +1,3 @@
-[google doc for writing the summary and procee](https://docs.google.com/document/d/1NXgOpI6pqWzeW4MeygGTeQwRhyyjIL7MP7g-uSwMHr0/edit#)
 # Conference Poster & Promotional Material
 [Conference Poster PDF](../../blob/master/Documents/Presentation2.pdf)
 ![](../../blob/master/Documents/conferencePosterImage.jpg)
@@ -65,18 +64,14 @@ c8ac124 f69c859 468505b
 - did [readme.md](../../blob/master/README.md) 813ae4f
 - wrote Interview questions for Dr Boden
 - reticle images [#3](../../issues/3)
-- ~~wrote questions for the users~~ ⚠️ add to issue 9 with proof
-- ~~as per users' permission made pictures and did the audio recording of the questions~~
-- ~~only 3 users allowed the audio recording~~ ⚠️ add to issue 15, add to raw data folder
 - [one user story](../../wiki/User-Stories) [#16](../../issues/16) | [history](../../wiki/User-Stories/_history)
-- ~~Had two ideas about making the poster, either a background of Jacaranda or a foreground of a led pencil. Made both of these prototypes on my Samsung Note 5.~~ ⚠️ add to issue #25
-- ~~Uploaded the data from interviews to google drive, the data includes pictures and audio clips.~~ ⚠️ add to issue #15
 
 ## Sing Jiang Lee(Jason)
 - text on console [#1](../../issues/1) [#8](../../issues/8) 90ec0ec 4a14d34 
 - [Brocure](../../blob/master/Documents/deco3500-brochure.pdf) a0f8c41 
 - [Digital Prototype](../Prototype-VR-Unity) 8554340 1ec54f7 c667d5d
 - [Functional Requirements](../Functional-and-Non-Functional) [#14](../../issues/14) | [history](../Functional-and-Non-Functional/_history)
+
 ## Jiacheng Peng
 - video [#17](../../issues/17)
-- [User Stories](../User-Stories) [#16](../../issues/16)
+- [User Stories](../User-Stories) [#16](../../issues/16) | [history](https://github.com/deco3500-2018/Team-Robin/wiki/User-Stories/_history)
