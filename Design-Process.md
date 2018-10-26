@@ -27,14 +27,14 @@ As you can see the idea of having a plane and a dot to land on has always been a
 
 ![](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/deco3500_2.jpg)
 
-This image demonstrates a bit better of how the original application was to work. But as you can probably tell from the scribbled outline, is that this iteration was later abandoned. Having the scrollbars conflicted with one of the VR design principles and also does not fit in with this VR design type. [Google VR Design Principles](https://designguidelines.withgoogle.com/cardboard/designing-for-google-cardboard/physiological-considerations.html#physiological-considerations-head-tracking) state that all 2d elements must be put into a 3d space so the scrollbars had to be replaced with with teh console. Having the scrollbars constantly there would become distracting. Having the scrollbars there would also not give users control over what they can see, they are forced to have the scrollbars there, so it was decided to remove the scrollbars and instead place a control panel in game to allow a more immersive experience. This is how the below sketch was created.
+This image demonstrates a bit better of how the original application was to work. But as you can probably tell from the scribbled outline, is that this iteration was later abandoned. Having the scrollbars conflicted with one of the VR design principles and also does not fit in with this VR design type. [Google VR Design Principles](https://designguidelines.withgoogle.com/cardboard/designing-for-google-cardboard/physiological-considerations.html#physiological-considerations-head-tracking) state that all 2d elements must be put into a 3d space so the scrollbars had to be replaced with the console. Having the scrollbars constantly there would become distracting. Having the scrollbars there would also not give users control over what they can see, they are forced to have the scrollbars there, so it was decided to remove the scrollbars and instead place a control panel in game to allow a more immersive experience. This is how the below sketch was created.
 
 ![](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/finalDraftDesign.JPG)
 
 This sketch demonstrates the introduction of the control panel. This control panel grants the users a more immersive way of controlling the numbers in the application. With this draft, I still kept the scrollbars, but this was later changed to the number pad, which can be seen in the final version of this prototype.
 
 ![](https://github.com/deco3500-2018/Team-Robin/blob/master/Images/controlPanel-1.jpg)
-This image demonstrtes the control panel which users use to input the number for the distance between the brick and dot in order to get it to land in the correct space. To explain in more detail the users are given the inital velocity of _5m/s_ changing _y_ displacment of _30m_, and the user is supposed to figure out the change in _x_ dsipalcment by figuring out the time taken. In the end _t_ value becomes _2.47s_ which then makes the change in _x_ displacment _12.37m_ or rounded up to be _13m_. Unfortunatly due to time constraints teh _t_ aspet was never implemented into the prototype. One limitation of our prototype is it is intended to give multiple authentic learning problems but our current prototype only does one.
+This image demonstrates the control panel which users use to input the number for the distance between the brick and dot in order to get it to land in the correct space. To explain in more detail the users are given the initial velocity of _5m/s_ changing _y_ displacement of _30m_, and the user is supposed to figure out the change in _x_ displacement by figuring out the time taken. In the end, _t_ value becomes _2.47s_ which then makes the change in _x_ displacement _12.37m_ or rounded up to be _13m_. Unfortunately due to time constraints, the _t_ aspect was never implemented into the prototype. One limitation of our prototype is it is intended to give multiple authentic learning problems but our current prototype only does one.
 
 # Who did What
 ## Mikaela Rae Somerville
@@ -60,19 +60,16 @@ c8ac124 f69c859 468505b
 
 ## Salman Mushtaque
 - [Conference Poster](../../blob/master/Documents/Presentation2.pdf)
-- interviewed users
+- interviewed 5 users
 - [Proposal](../Proposal)
 - did [readme.md](../../blob/master/README.md) 813ae4f
 - wrote Interview questions for Dr Boden
 - reticle images [#3](../../issues/3)
-- interviewed 5 users
-- wrote questions for the users
-- as per users' permission made pictures and did the audio recording of the questions
-- only 3 users allowed the audio recording
-- write user stories
-- wireframed the poster
-- designed the poster
-- Had two idead about making the poster, either a background of Jacaranda or a foreground of a led pencil. Made both of these prototypes on my Samsung Note 5.
+- ~~~wrote questions for the users~~~ ⚠️ add to issue 9 with proof
+- ~~~as per users' permission made pictures and did the audio recording of the questions
+- only 3 users allowed the audio recording~~~ ⚠️ add to issue 15, add to raw data folder
+- [one user story](../../wiki/User-Stories) [#16](../../issues/16) | [history](../../wiki/User-Stories/_history)
+- ~~Had two ideas about making the poster, either a background of Jacaranda or a foreground of a led pencil. Made both of these prototypes on my Samsung Note 5.~~ ⚠️ add to issue #25
 
 - Uploaded the data from interviews to google drive, the data includes pictures and audio clips.
 
