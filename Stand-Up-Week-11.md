@@ -10,7 +10,11 @@ Due to me spending so much time on this course my other course has fallen greatl
 FInished up the prototype and help Salman with his user testing session. I have finished this today the latest build can be found [here](https://github.com/deco3500-2018/Team-Robin/blob/master/Builds/10-10-18%20build.apk)
 
 # Salman Mushtaque
-
+* Half of the work is done on my poster. Spending 30 minutes daily on the poster seems like a better idea for I feel rusty with the Adobe tools after so much time. I consult the youtube tutorials and make something new. 
+* Since the focus of our social and mobile project is Education, I have made something that relates to education. A led pencil right in the centre of the page. Making a computer is also a good idea but it won't be a good divider for the scheme of the page. The uniform division of page can be done by something that is verticle.
+* The interviewees and making excuses for testing. I have to find a way to get it tested by at least 5 users.
+* While giving the description of why I am interviewing, it is really important to mention that the focus of this product is on the teachers primarily and on students secondarily (self-note).
+* Reviewing the literature and listening to Dr Boden's interview can really help me in sticking to the priorities of our project focus.  
 # Sing Jiang Lee
 
 # Jiacheng Peng
