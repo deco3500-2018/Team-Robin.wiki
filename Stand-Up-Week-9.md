@@ -38,5 +38,12 @@ keep working on Unity and watching the tutorial for unity.
 Looking for related paper and finish the bibliography
 
 # Salman Mushtaque
-
+* Did research on how to run the user tests
+* Though, I have done some User Tests in DECO1400 but testing the VR might take something route of investigation.
+** https://bunnyfoot.com/2016/07/the-reality-of-virtual-reality-user-testing-our-top-tips/
+** https://www.blazemeter.com/blog/user-testing-of-virtual-reality-applications
+* A detailed overview of these readings gave me the perspective to test what is to be tested with priority
+* Contacted with my links to get appointments about the testing of our prototype.
+* Started doing planning for Poster Presentation, designing and printing the poster is my responsibility so I have to plan ahead
+* Started work on the poster, selected my colour palette and design scheme for the poster.
 # Sing Jiang Lee
