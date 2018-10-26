@@ -16,7 +16,8 @@ FInished up the prototype and help Salman with his user testing session. I have 
 * While giving the description of why I am interviewing, it is really important to mention that the focus of this product is on the teachers primarily and on students secondarily (self-note).
 * Reviewing the literature and listening to Dr Boden's interview can really help me in sticking to the priorities of our project focus.  
 # Sing Jiang Lee
-## I did some of the documentation on wiki pages, and solve GitHub issues. And also redo the missing part in unity. I try to get unity solutions online.
+## what I did
+I did some of the documentation on wiki pages, and solve GitHub issues. And also redo the missing part in unity. I try to get unity solutions online.
 
 ## Challengers 
 The challenge was using unity on github. They was problem when pushing the progress and the file will be overwrite. I have clone the prototype several time.
